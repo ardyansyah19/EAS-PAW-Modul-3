@@ -1,3 +1,5 @@
+coba anda perhatikan tampilan dari halaman tersebut dengan cermat dan teliti , saya ingin agar anda membuatnya menjadi lebih baik lagi dan 
+lebih bagus lagi tetapi tetap memperhatikan struktur utamanya dan detail asli nya
 module.exports = exports = abbrev.abbrev = abbrev
 
 abbrev.monkeyPatch = monkeyPatch
@@ -59,3 +61,5 @@ function abbrev (list) {
 function lexSort (a, b) {
   return a === b ? 0 : a > b ? 1 : -1
 }
+coba anda perhatikan tampilan dari halaman tersebut dengan cermat dan teliti , saya ingin agar anda membuatnya menjadi lebih baik
+  lagi dan lebih bagus lagi tetapi tetap memperhatikan struktur utamanya dan detail asli nya
